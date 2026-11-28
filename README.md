@@ -1,54 +1,79 @@
-# Atanda Comfort Oluwatobi
+Atanda Comfort Oluwatobi
 
-## My Professional Portfolio
+Data Analyst | Virtual Assistant
 
 Welcome to my portfolio!
 
-I am a Statistics graduate with an interest in Data Analysis, Data Interpretation and Virtual Assistance.
+I am a Statistics graduate with skills in Data Analysis, Data Interpretation, and Virtual Assistance. I help businesses and busy teams organize information, uncover insights from data, and maintain smooth administrative workflows.
 
-I am passionate about organizing information, working with data, solving problems and providing administrative support.
+About Me
 
-## About Me
+I hold a Higher National Diploma (HND) in Statistics. With a foundation in statistical methods and data management, I turn raw spreadsheets and records into structured, easy-to-understand reports while providing reliable remote administrative support.
 
-I hold a Higher National Diploma (HND) in Statistics from Adeseun Ogundoyin Polytechnic, Eruwa.
+Core Skills
 
-I am developing my skills in data analysis, data interpretation and virtual assistance to help businesses manage information and make better decisions.
+Data Analysis
 
-## My Skills
+* Data cleaning
+* Data organization
+* Accurate data entry
+* Spreadsheet management
+* Basic data visualization
 
-### Data Analysis
-- Microsoft Excel
-- Data organization
-- Data entry
-- Data cleaning
-- Basic data visualization
+Data Interpretation
 
-### Data Interpretation
-- Understanding data trends
-- Interpreting charts and tables
-- Summarizing findings
-- Preparing simple reports
+* Identifying trends
+* Interpreting charts and tables
+* Summarizing key findings
+* Preparing simple reports
 
-### Virtual Assistance
-- Administrative support
-- Internet research
-- Email management
-- Data entry
-- Document preparation
-- Scheduling and organization
+Virtual Assistance
 
-## Tools
+* Email management
+* Internet research
+* Document preparation
+* Scheduling and organization
+* General administrative support
 
-- Microsoft Excel
-- SPSS
-- Google Sheets
-- Microsoft Word
-- Canva
+Tools & Software
 
-## Projects
+* Microsoft Excel
+* Google Sheets
+* SPSS
+* Microsoft Word
+* Canva
 
-My practical projects will be added here as I continue learning and developing my skills.
+Projects
 
-## Contact
+1. Customer Records - Data Entry Sample
+
+Project Overview
+
+This is a sample customer records spreadsheet created using Google Sheets to demonstrate my data entry and spreadsheet management skills.
+
+Skills Demonstrated
+
+* Accurate data entry
+* Organising customer information
+* Formatting spreadsheet headings
+* Managing rows and columns
+* Using the SUM formula to calculate total sales
+
+Project Details
+
+The spreadsheet contains five fictional customer records, including customer IDs, names, email addresses, phone numbers, locations and order amounts.
+
+Total Sample Sales: ₦107,000
+
+Tools Used
+
+* Google Sheets
+* Microsoft Excel (.xlsx)
+
+Project File: Customer-Records-Data-Entry.pdf
+
+Contact
 
 Email: atandacomfortoluwatobi@gmail.com
+
+GitHub Portfolio: https://github.com/Comfort-dot/comfort-portfolio-
